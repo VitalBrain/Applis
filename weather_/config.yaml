@@ -1,0 +1,10 @@
+interval_minutes: 30
+state_file: "alerts_state.json"
+
+cities:
+  - name: Paris
+    latitude: 48.8566
+    longitude: 2.3522
+  - name: Nantes
+    latitude: 47.2184
+    longitude: -1.5536
