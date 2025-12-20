@@ -758,7 +758,7 @@
 		</data>
 		<key>Resources/base_library.zip</key>
 		<data>
-		4xGDMmZeTkm1A7DhaHO6p+Dh2sg=
+		Gg13K5T4eO6uqu6pIsG+qpLn8XE=
 		</data>
 		<key>Resources/certifi/cacert.pem</key>
 		<data>
@@ -768,6 +768,10 @@
 		<data>
 		2jmj7l5rSw0yVb/vlWAYkK/YBwk=
 		</data>
+		<key>Resources/config.yaml</key>
+		<data>
+		AZoYjFbOZZpXxXppoMtV6GJliLY=
+		</data>
 		<key>Resources/dateutil/zoneinfo/dateutil-zoneinfo.tar.gz</key>
 		<data>
 		c+JCO8FU6iR/UDl+lpaYpwphJ6s=
@@ -776,29 +780,9 @@
 		<data>
 		eEHOuYpZLB0vKGVIWGZOh5rH8+o=
 		</data>
-		<key>Resources/json/__init__.py</key>
+		<key>Resources/icon.png</key>
 		<data>
-		8aoqpZDS6jMYmrPJGq//2p3y6K4=
-		</data>
-		<key>Resources/json/__main__.py</key>
-		<data>
-		dIhZWmDX7iuuZWxOBwY8x0V35pY=
-		</data>
-		<key>Resources/json/decoder.py</key>
-		<data>
-		7IMyb0oN8XRnrZt94BzzJll4XWk=
-		</data>
-		<key>Resources/json/encoder.py</key>
-		<data>
-		Y93HN5cP/mKCuGJ5GcRTl8IA+wA=
-		</data>
-		<key>Resources/json/scanner.py</key>
-		<data>
-		NwXcqSu7aKYoY9KyyfRuvp01jfg=
-		</data>
-		<key>Resources/json/tool.py</key>
-		<data>
-		3iyNOEJtNvHHNV7/qG92GvrxQko=
+		rqbthbQuBfnXs82lYp7PhULv+nE=
 		</data>
 		<key>Resources/numpy-2.3.5.dist-info/INSTALLER</key>
 		<data>
@@ -814,7 +798,7 @@
 		</data>
 		<key>Resources/numpy-2.3.5.dist-info/RECORD</key>
 		<data>
-		KI2vmtMfBTsD25wrd1Azk25pHbA=
+		qlNizMCkNlP0SkDupmen5h9Guy8=
 		</data>
 		<key>Resources/numpy-2.3.5.dist-info/WHEEL</key>
 		<data>
@@ -6708,21 +6692,93 @@
 		<data>
 		PvRsvYbuicCrkveB6jp+D7Y2VDA=
 		</data>
-		<key>Resources/pathlib/__init__.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/COPYING</key>
 		<data>
-		/uK+IUtahfrKRpizrBguHR1pIhk=
+		vuRh3wRiDih11twKg1pE63idozA=
 		</data>
-		<key>Resources/pathlib/_local.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/COPYING.LGPL</key>
 		<data>
-		5KN8L2VYa9OUq/RuEeBGyTM7HTg=
+		GQZsFzPsAnMO6yCcP/z+QKgRiWE=
 		</data>
-		<key>Resources/pathlib/_os.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/INSTALLER</key>
 		<data>
-		YcAFoJFQlrPIOPzuDRw0zq1S4EQ=
+		16AxQdXWseiLa1nvCLZoHfISxZk=
 		</data>
-		<key>Resources/pathlib/types.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/METADATA</key>
 		<data>
-		tvh8dee26b6MbIXFLWDWxDn9oZw=
+		AmdhIgloG6MQOV2VvaUhSaf+SA8=
+		</data>
+		<key>Resources/pystray-0.19.5.dist-info/RECORD</key>
+		<data>
+		JDV7ftcHXPrAnL6a270+RcVRCVw=
+		</data>
+		<key>Resources/pystray-0.19.5.dist-info/REQUESTED</key>
+		<data>
+		2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+		</data>
+		<key>Resources/pystray-0.19.5.dist-info/WHEEL</key>
+		<data>
+		qdMFCvYivaG9c8ANw3diX/RNJVk=
+		</data>
+		<key>Resources/pystray-0.19.5.dist-info/top_level.txt</key>
+		<data>
+		fI39+2o7lK/mlaFJO1OxCzOupEY=
+		</data>
+		<key>Resources/pystray-0.19.5.dist-info/zip-safe</key>
+		<data>
+		rcg7GeeTSRscbqD9i0bNnzLlkvw=
+		</data>
+		<key>Resources/pystray/__init__.py</key>
+		<data>
+		MYvhk3f8ZxlkJ/279FjvL6FxP6I=
+		</data>
+		<key>Resources/pystray/_appindicator.py</key>
+		<data>
+		6Z14qCBJwo9Z3uyyBfOzgFOBrHA=
+		</data>
+		<key>Resources/pystray/_base.py</key>
+		<data>
+		NIMlhJNj9J/VUyRlGQHs0a2GKVk=
+		</data>
+		<key>Resources/pystray/_darwin.py</key>
+		<data>
+		ZjlpY3sHL0aDoufLPuVC8A+y0ig=
+		</data>
+		<key>Resources/pystray/_dummy.py</key>
+		<data>
+		rdhEJZc+yoPU/dgKFSjnOvbW+8I=
+		</data>
+		<key>Resources/pystray/_gtk.py</key>
+		<data>
+		11sLKkaTdQTrPXr/jHe8mFziWEg=
+		</data>
+		<key>Resources/pystray/_info.py</key>
+		<data>
+		Hy+92+r4KyelzP+858xXuMVJBLY=
+		</data>
+		<key>Resources/pystray/_util/__init__.py</key>
+		<data>
+		kMhCZYnodTk0NEOLfWwBEkx2C6Q=
+		</data>
+		<key>Resources/pystray/_util/gtk.py</key>
+		<data>
+		lbDmcBWwxIsV95MnWJQvs7tuwKI=
+		</data>
+		<key>Resources/pystray/_util/notify_dbus.py</key>
+		<data>
+		Q8mjz7gU9nnuEjOoyvnVTpdWrgE=
+		</data>
+		<key>Resources/pystray/_util/win32.py</key>
+		<data>
+		5Ou5HniPqAw7vQaQ9WnLqzySt1Y=
+		</data>
+		<key>Resources/pystray/_win32.py</key>
+		<data>
+		EGfV+u9NCNqFZjl+6/NpgvITjf4=
+		</data>
+		<key>Resources/pystray/_xorg.py</key>
+		<data>
+		iLAqRxudHt65NniceKbapLaQM/w=
 		</data>
 		<key>Resources/pytz/zoneinfo/Africa/Abidjan</key>
 		<data>
@@ -9200,106 +9256,6 @@
 		<data>
 		s/li9n6JUOL6hFGKUaXGHH86jpE=
 		</data>
-		<key>Resources/requests-2.32.5.dist-info/INSTALLER</key>
-		<data>
-		16AxQdXWseiLa1nvCLZoHfISxZk=
-		</data>
-		<key>Resources/requests-2.32.5.dist-info/METADATA</key>
-		<data>
-		yheSDmnzxxAzIhUSdROc9Ifk2gg=
-		</data>
-		<key>Resources/requests-2.32.5.dist-info/RECORD</key>
-		<data>
-		VM3hrgtXDQVeK8L4/3rg79t+OgA=
-		</data>
-		<key>Resources/requests-2.32.5.dist-info/REQUESTED</key>
-		<data>
-		2jmj7l5rSw0yVb/vlWAYkK/YBwk=
-		</data>
-		<key>Resources/requests-2.32.5.dist-info/WHEEL</key>
-		<data>
-		5yJNqX7e37nQI5z3yt526+OZd0M=
-		</data>
-		<key>Resources/requests-2.32.5.dist-info/licenses/LICENSE</key>
-		<data>
-		V67QsPdOY/a4XM4RvOKboXELQis=
-		</data>
-		<key>Resources/requests-2.32.5.dist-info/top_level.txt</key>
-		<data>
-		XkgqihqDDVW4SWeasmsjFG6Qzrk=
-		</data>
-		<key>Resources/requests/__init__.py</key>
-		<data>
-		ZIWW46wVE+Ek/gSj/+MPixvButc=
-		</data>
-		<key>Resources/requests/__version__.py</key>
-		<data>
-		8Gdlq6avHc4uMG/hXGCPdhYz7gY=
-		</data>
-		<key>Resources/requests/_internal_utils.py</key>
-		<data>
-		g6hhKn/mdHe11hqMQ1jSLVsJn34=
-		</data>
-		<key>Resources/requests/adapters.py</key>
-		<data>
-		c5Dwe2JM4Gmt+IxCOatnO0QaW40=
-		</data>
-		<key>Resources/requests/api.py</key>
-		<data>
-		4qzG1KznR/ce0gpBNfZmSpO80vo=
-		</data>
-		<key>Resources/requests/auth.py</key>
-		<data>
-		vZYUa6QYD4FtvZxpPwsR7MIe4hQ=
-		</data>
-		<key>Resources/requests/certs.py</key>
-		<data>
-		pFDmzRGASQ/TdvWHS3IKo68pS/U=
-		</data>
-		<key>Resources/requests/compat.py</key>
-		<data>
-		yEOSNjeQ/D470WwDo9gNCEyy7Ls=
-		</data>
-		<key>Resources/requests/cookies.py</key>
-		<data>
-		kEoRj0ybSNY3xczmVwGMJIZRNSc=
-		</data>
-		<key>Resources/requests/exceptions.py</key>
-		<data>
-		tTjlC6JMnYiwrzgiSmRMKHzq6SU=
-		</data>
-		<key>Resources/requests/help.py</key>
-		<data>
-		Xy5qZlaees0woQWIpDbY/fvMjOg=
-		</data>
-		<key>Resources/requests/hooks.py</key>
-		<data>
-		bCrr5kLWRx5wU0xF4DnfcJsjQ10=
-		</data>
-		<key>Resources/requests/models.py</key>
-		<data>
-		QGnpAHLnbzGCkrZ9MrzNE4XfFuM=
-		</data>
-		<key>Resources/requests/packages.py</key>
-		<data>
-		KFt6jCGP2s4ThNe2GhACwAyyrZE=
-		</data>
-		<key>Resources/requests/sessions.py</key>
-		<data>
-		rxksblvdoi/ZElnrBTJODCcnW9c=
-		</data>
-		<key>Resources/requests/status_codes.py</key>
-		<data>
-		z1nAfS36KEdQdLhZLbH+gCSgK5s=
-		</data>
-		<key>Resources/requests/structures.py</key>
-		<data>
-		tcLHQLn/fSeoOsTIDjrnQaoztb4=
-		</data>
-		<key>Resources/requests/utils.py</key>
-		<data>
-		ST5BJK/VeFyp0YTFg3XBGewNges=
-		</data>
 		<key>Resources/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/INSTALLER</key>
 		<data>
 		16AxQdXWseiLa1nvCLZoHfISxZk=
@@ -9651,6 +9607,236 @@
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Frameworks/AppKit/_AppKit.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			V/vhWQ+eWMNrrxIHbOUbgN7r4yY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"57fbe1590f9e58c36baf12076ce51b80deebe326"</string>
+		</dict>
+		<key>Frameworks/AppKit/_inlines.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			wEdRPlKPBAapjzGC/mBlT3Mp3bU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c047513e528f0406a98f3182fe60654f7329ddb5"</string>
+		</dict>
+		<key>Frameworks/CoreFoundation/_CoreFoundation.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			V3TD1JcptRb7m/jKa+gpaMGWcxc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5774c3d49729b516fb9bf8ca6be82968c1967317"</string>
+		</dict>
+		<key>Frameworks/CoreFoundation/_inlines.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			taL/W836OjYlw6G3ijGO0U2SvPM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b5a2ff5bcdfa3a3625c3a1b78a318ed14d92bcf3"</string>
+		</dict>
+		<key>Frameworks/Foundation/_Foundation.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ps17njitWUvkSyLW5zfoHNjVlnU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a6cd7b9e38ad594be44b22d6e737e81cd8d59675"</string>
+		</dict>
+		<key>Frameworks/Foundation/_inlines.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+Jml6FoGj0v0nrHiiDDs1XbJAOs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f899a5e85a068f4bf49eb1e28830ecd576c900eb"</string>
+		</dict>
+		<key>Frameworks/PIL/.dylibs</key>
+		<dict>
+			<key>symlink</key>
+			<string>__dot__dylibs</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libXau.6.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dFQtVC5MjLBzo/FEi6H1GoW++LI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"74542d542e4c8cb073a3f1448ba1f51a85bef8b2"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libavif.16.3.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HmyrfavhqFlxL/bpqxToHvSMjF8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1e6cab7dabe1a859712ff6e9ab14e81ef48c8c5f"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libjpeg.62.4.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			eMBb4XWccCSAfT6oBXt+VrMTvVU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"78c05be1759c7024807d3ea8057b7e56b313bd55"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/liblcms2.2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			1GiJNLFOa13QIy1WQdVxZFx6+iE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d4688934b14e6b5dd0232d5641d571645c7afa21"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/liblzma.5.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			LgYpwLRWvdj+lDQZnto8zfi53t0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2e0629c0b456bdd8fe9434199eda3ccdf8b9dedd"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libopenjp2.2.5.4.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MYQWdgp/xuPAir2asDZJOoELKLo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"318416760a7fc6e3c08abd9ab036493a810b28ba"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libsharpyuv.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+y7HyN1KGRXuYMi1GrLj3maZT4g=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fb2ec7c8dd4a1915ee60c8b51ab2e3de66994f88"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libtiff.6.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VUxjllqd2n2Ox5MMxe8slmN6cn4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"554c63965a9dda7d8ec7930cc5ef2c96637a727e"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libwebp.7.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aDDgURSVdDeI1+i+swYbPgtPHNo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6830e0511495743788d7e8beb3061b3e0b4f1cda"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libwebpdemux.2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pbBjgc4CZDuo41KYYIZ72VKjwFM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a5b06381ce02643ba8e3529860867bd952a3c053"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libwebpmux.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MKIVu+/NfNNvwHE13gpEXq/6u0E=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"30a215bbefcd7cd36fc07135de0a445eaffabb41"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libxcb.1.1.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ONWJX5SRK/lrp/DPXG6RzUuDvOA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"38d5895f94912bf96ba7f0cf5c6e91cd4b83bce0"</string>
+		</dict>
+		<key>Frameworks/PIL/__dot__dylibs/libz.1.3.1.zlib-ng.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Kbh4qsz5GGp1CaKmD1ZPl5YNCBI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"29b878aaccf9186a7509a2a60f564f97960d0812"</string>
+		</dict>
+		<key>Frameworks/PIL/_avif.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TGunAePWVIcF1s5ncJakpQJPSfg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4c6ba701e3d6548705d6ce677096a4a5024f49f8"</string>
+		</dict>
+		<key>Frameworks/PIL/_imaging.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sjeEKhnSoFTvhchNqF1Uf7czvuU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b237842a19d2a054ef85c84da85d547fb733bee5"</string>
+		</dict>
+		<key>Frameworks/PIL/_imagingcms.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zQYUff4upC+Sv0gLkmprzNR730I=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cd06147dfe2ea42f92bf480b926a6bccd47bdf42"</string>
+		</dict>
+		<key>Frameworks/PIL/_imagingmath.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pqjGtPogMwDRHohg7oCFx+dusbI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a6a8c6b4fa203300d11e8860ee8085c7e76eb1b2"</string>
+		</dict>
+		<key>Frameworks/PIL/_imagingtk.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			gm5nW+anYIag7SjBHSTmRbcYv1U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"826e675be6a76086a0ed28c11d24e645b718bf55"</string>
+		</dict>
+		<key>Frameworks/PIL/_webp.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pfXdG2eZK/IC4LYHUzcM1KTT+3w=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a5f5dd1b67992bf202e0b60753370cd4a4d3fb7c"</string>
+		</dict>
 		<key>Frameworks/Python</key>
 		<dict>
 			<key>symlink</key>
@@ -9721,15 +9907,30 @@
 			<key>requirement</key>
 			<string>cdhash H"18461dc32a90f9ba928fd6eac29679c382a413b1"</string>
 		</dict>
+		<key>Frameworks/config.yaml</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Resources/config.yaml</string>
+		</dict>
 		<key>Frameworks/dateutil</key>
 		<dict>
 			<key>symlink</key>
 			<string>../Resources/dateutil</string>
 		</dict>
-		<key>Frameworks/json</key>
+		<key>Frameworks/icon.png</key>
 		<dict>
 			<key>symlink</key>
-			<string>../Resources/json</string>
+			<string>../Resources/icon.png</string>
+		</dict>
+		<key>Frameworks/libXau.6.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libXau.6.dylib</string>
+		</dict>
+		<key>Frameworks/libavif.16.3.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libavif.16.3.0.dylib</string>
 		</dict>
 		<key>Frameworks/libcrypto.3.dylib</key>
 		<dict>
@@ -9740,6 +9941,31 @@
 			<key>requirement</key>
 			<string>cdhash H"683ae9a566ed0e11683312622a92860f2c568309"</string>
 		</dict>
+		<key>Frameworks/libjpeg.62.4.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libjpeg.62.4.0.dylib</string>
+		</dict>
+		<key>Frameworks/liblcms2.2.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/liblcms2.2.dylib</string>
+		</dict>
+		<key>Frameworks/liblzma.5.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/liblzma.5.dylib</string>
+		</dict>
+		<key>Frameworks/libopenjp2.2.5.4.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libopenjp2.2.5.4.dylib</string>
+		</dict>
+		<key>Frameworks/libsharpyuv.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libsharpyuv.0.dylib</string>
+		</dict>
 		<key>Frameworks/libssl.3.dylib</key>
 		<dict>
 			<key>cdhash</key>
@@ -9748,6 +9974,36 @@
 			</data>
 			<key>requirement</key>
 			<string>cdhash H"832afc59c3ac3a19fe845f691563d377b5eb98fd"</string>
+		</dict>
+		<key>Frameworks/libtiff.6.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libtiff.6.dylib</string>
+		</dict>
+		<key>Frameworks/libwebp.7.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libwebp.7.dylib</string>
+		</dict>
+		<key>Frameworks/libwebpdemux.2.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libwebpdemux.2.dylib</string>
+		</dict>
+		<key>Frameworks/libwebpmux.3.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libwebpmux.3.dylib</string>
+		</dict>
+		<key>Frameworks/libxcb.1.1.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libxcb.1.1.0.dylib</string>
+		</dict>
+		<key>Frameworks/libz.1.3.1.zlib-ng.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libz.1.3.1.zlib-ng.dylib</string>
 		</dict>
 		<key>Frameworks/libzstd.1.dylib</key>
 		<dict>
@@ -9879,6 +10135,24 @@
 			</data>
 			<key>requirement</key>
 			<string>cdhash H"0783fdd7083ad140b1f24fe990a12c221f38628d"</string>
+		</dict>
+		<key>Frameworks/objc/_machsignals.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pTn8PxLaqwEpRjVL3FW5zguNqFc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a539fc3f12daab012946354bdc55b9ce0b8da857"</string>
+		</dict>
+		<key>Frameworks/objc/_objc.cpython-314-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			tkuCd5gCN2YydWQBFOii2YWsyJ8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b64b8277980237663275640114e8a2d985acc89f"</string>
 		</dict>
 		<key>Frameworks/pandas-2.3.3.dist-info</key>
 		<dict>
@@ -10596,10 +10870,15 @@
 			<key>symlink</key>
 			<string>../../Resources/pandas/util</string>
 		</dict>
-		<key>Frameworks/pathlib</key>
+		<key>Frameworks/pystray</key>
 		<dict>
 			<key>symlink</key>
-			<string>../Resources/pathlib</string>
+			<string>../Resources/pystray</string>
+		</dict>
+		<key>Frameworks/pystray-0.19.5.dist-info</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Resources/pystray-0.19.5.dist-info</string>
 		</dict>
 		<key>Frameworks/python3.14</key>
 		<dict>
@@ -11134,16 +11413,6 @@
 			<key>symlink</key>
 			<string>../Resources/pyxlsb-1.0.10.dist-info</string>
 		</dict>
-		<key>Frameworks/requests</key>
-		<dict>
-			<key>symlink</key>
-			<string>../Resources/requests</string>
-		</dict>
-		<key>Frameworks/requests-2.32.5.dist-info</key>
-		<dict>
-			<key>symlink</key>
-			<string>../Resources/requests-2.32.5.dist-info</string>
-		</dict>
 		<key>Frameworks/setuptools</key>
 		<dict>
 			<key>symlink</key>
@@ -11300,6 +11569,26 @@
 			</data>
 			<key>requirement</key>
 			<string>cdhash H"779cb1b3a7e18307563caaeae03407c25c479269"</string>
+		</dict>
+		<key>Resources/AppKit</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/AppKit</string>
+		</dict>
+		<key>Resources/CoreFoundation</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/CoreFoundation</string>
+		</dict>
+		<key>Resources/Foundation</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/Foundation</string>
+		</dict>
+		<key>Resources/PIL</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/PIL</string>
 		</dict>
 		<key>Resources/Python</key>
 		<dict>
@@ -12641,7 +12930,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rirdk/5vj9H2INkaD09/XAeDT+jMMw0CXI0sQUYTOLE=
+			kmTG6x6zIDyQlBs5OM3hDiqyHW8k9AKpjlS3LSyU9gg=
 			</data>
 		</dict>
 		<key>Resources/certifi/cacert.pem</key>
@@ -12663,6 +12952,13 @@
 			<key>symlink</key>
 			<string>../Frameworks/charset_normalizer</string>
 		</dict>
+		<key>Resources/config.yaml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ozzf4iAgnx0iUjafucKOtVUpPMw5tJVEVVbbEnfqVqg=
+			</data>
+		</dict>
 		<key>Resources/dateutil/zoneinfo/dateutil-zoneinfo.tar.gz</key>
 		<dict>
 			<key>hash2</key>
@@ -12677,57 +12973,87 @@
 			uQo7VuWRab4Phv4EEGmfQsyqFqDIXZgO8OtgaAMvCzY=
 			</data>
 		</dict>
-		<key>Resources/json/__init__.py</key>
+		<key>Resources/icon.png</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lQItFQonor/VSsIb/ONYEslrU8Qgu3sBjctXPxPlLaA=
+			ZRGul6MQB7D+ePOGSUTxScxSb3GtwC2LpT4twL925/o=
 			</data>
 		</dict>
-		<key>Resources/json/__main__.py</key>
+		<key>Resources/libXau.6.dylib</key>
 		<dict>
-			<key>hash2</key>
-			<data>
-			ITXRje14vLlre5bhRLgiA5yQw3YJ/mMR7iOa8kJKADo=
-			</data>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libXau.6.dylib</string>
 		</dict>
-		<key>Resources/json/decoder.py</key>
+		<key>Resources/libavif.16.3.0.dylib</key>
 		<dict>
-			<key>hash2</key>
-			<data>
-			MCzlfLb0ERItfvKtKZfB/A8YSEn6s/H1hXUvGPIZXHM=
-			</data>
-		</dict>
-		<key>Resources/json/encoder.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			1opNBNLP2ViXSYMH8pNJBYtCw/SOpqpnOXFKCSAKfQE=
-			</data>
-		</dict>
-		<key>Resources/json/scanner.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VylYAX6uiELu3dDj0Y08VswKGXNIIkkV4dh86TeEF2Q=
-			</data>
-		</dict>
-		<key>Resources/json/tool.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qbRehFK9Gfug24Y9qGxsW3S/vZ/NGPWBz/ETmzPVr3U=
-			</data>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libavif.16.3.0.dylib</string>
 		</dict>
 		<key>Resources/libcrypto.3.dylib</key>
 		<dict>
 			<key>symlink</key>
 			<string>../Frameworks/libcrypto.3.dylib</string>
 		</dict>
+		<key>Resources/libjpeg.62.4.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libjpeg.62.4.0.dylib</string>
+		</dict>
+		<key>Resources/liblcms2.2.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/liblcms2.2.dylib</string>
+		</dict>
+		<key>Resources/liblzma.5.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/liblzma.5.dylib</string>
+		</dict>
+		<key>Resources/libopenjp2.2.5.4.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libopenjp2.2.5.4.dylib</string>
+		</dict>
+		<key>Resources/libsharpyuv.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libsharpyuv.0.dylib</string>
+		</dict>
 		<key>Resources/libssl.3.dylib</key>
 		<dict>
 			<key>symlink</key>
 			<string>../Frameworks/libssl.3.dylib</string>
+		</dict>
+		<key>Resources/libtiff.6.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libtiff.6.dylib</string>
+		</dict>
+		<key>Resources/libwebp.7.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libwebp.7.dylib</string>
+		</dict>
+		<key>Resources/libwebpdemux.2.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libwebpdemux.2.dylib</string>
+		</dict>
+		<key>Resources/libwebpmux.3.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libwebpmux.3.dylib</string>
+		</dict>
+		<key>Resources/libxcb.1.1.0.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libxcb.1.1.0.dylib</string>
+		</dict>
+		<key>Resources/libz.1.3.1.zlib-ng.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>PIL/.dylibs/libz.1.3.1.zlib-ng.dylib</string>
 		</dict>
 		<key>Resources/libzstd.1.dylib</key>
 		<dict>
@@ -12764,7 +13090,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S2sOcmzU63a0suuBawwnEdiTeqiD7rAk01I+iGtwicg=
+			4nxzcvh+b1YrfOxe/LqhMEIl4jdxhSqdUxsim8Zqj1Q=
 			</data>
 		</dict>
 		<key>Resources/numpy-2.3.5.dist-info/WHEEL</key>
@@ -12780,6 +13106,11 @@
 			<data>
 			7Cb63gyL2sIRpsHdADpl6xaIW5JTlUI+k/yqEVr0BSw=
 			</data>
+		</dict>
+		<key>Resources/objc</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/objc</string>
 		</dict>
 		<key>Resources/pandas-2.3.3.dist-info/INSTALLER</key>
 		<dict>
@@ -23298,32 +23629,158 @@
 			57SNOildSF8ehHn99uGwCZeAkTEuA6YMw6cYxjEyQ2I=
 			</data>
 		</dict>
-		<key>Resources/pathlib/__init__.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/COPYING</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BCpNCl4e9md42qhtwmmvIFvULQbnk+U9i5nf9MRZKMo=
+			Hk0MLrERuFHeEteyc3GVuVD642INKiOkdM6NRuHS5LY=
 			</data>
 		</dict>
-		<key>Resources/pathlib/_local.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/COPYING.LGPL</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3RBnpPxJIS0QWD4KNAzYfrY4p9cHJSA9QINLcCcvpnU=
+			5YPuimTNKudEQiv3ahKVg4rK42mDR/OirwdGLd+vDS0=
 			</data>
 		</dict>
-		<key>Resources/pathlib/_os.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/INSTALLER</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YehEmI5UvfR8CxGtKz/ZYfBYuzcHk0KPTGhovUDKtvI=
+			zuuue4knoyJ+UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg=
 			</data>
 		</dict>
-		<key>Resources/pathlib/types.py</key>
+		<key>Resources/pystray-0.19.5.dist-info/METADATA</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cjr60iuWKaUTyBUkBkTmMSBWFE79P2H2bU+ewyD90SQ=
+			BzsGIP5JpHBh0zbXEQd55sqAjoKUsKpc2dQ3sZedj7E=
+			</data>
+		</dict>
+		<key>Resources/pystray-0.19.5.dist-info/RECORD</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sw2ZHAqoYM0LKDwEvd+FfRnM0NgEEejN7wNV9fHFkEo=
+			</data>
+		</dict>
+		<key>Resources/pystray-0.19.5.dist-info/REQUESTED</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+			</data>
+		</dict>
+		<key>Resources/pystray-0.19.5.dist-info/WHEEL</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			a+zpFRIJzOq5QfuhBzbhiA1eHTzNCJn8OdRvhdNX0Rk=
+			</data>
+		</dict>
+		<key>Resources/pystray-0.19.5.dist-info/top_level.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6xvZ5fFN6P3IotgMJLAHeWonXXZzDdf47BhMLsXEHlg=
+			</data>
+		</dict>
+		<key>Resources/pystray-0.19.5.dist-info/zip-safe</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+			</data>
+		</dict>
+		<key>Resources/pystray/__init__.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yOK3au9oYpkjNOyhzIizGbcNtk3Jo5HqQcVaZ1wfwg0=
+			</data>
+		</dict>
+		<key>Resources/pystray/_appindicator.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			U4Q5uh9DlnhFaQptUJQUB6nRm+45FWZKXlUvvKt1XzY=
+			</data>
+		</dict>
+		<key>Resources/pystray/_base.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2WTjrh9iI4zclkEUka2LKERpBSPxrJ72i/otM3byK34=
+			</data>
+		</dict>
+		<key>Resources/pystray/_darwin.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/cUd/iu9zhSNxNERZE87fApDf1/8+3f7WsrcNrhr6jo=
+			</data>
+		</dict>
+		<key>Resources/pystray/_dummy.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Yc9fwPRDaS2eKaY2jUsyB1f7SmoGAb5fRry50GyiDww=
+			</data>
+		</dict>
+		<key>Resources/pystray/_gtk.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			o41hmtOAv9Df417U3PlG4t4v4JJkYX/dyoCI8sVCYGA=
+			</data>
+		</dict>
+		<key>Resources/pystray/_info.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			x5dL6v49WYIjYvK3HxjTNtSlgIJpNuY4LymXGY3jIgA=
+			</data>
+		</dict>
+		<key>Resources/pystray/_util/__init__.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			RB9bGH0M4ab8HyXybPOEg1aIw3Y/TfouF1PWVzf/hMY=
+			</data>
+		</dict>
+		<key>Resources/pystray/_util/gtk.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			7quhuGEx/kihDxrBr4/PKftX/UmrZfsfQqwcjkXjWbI=
+			</data>
+		</dict>
+		<key>Resources/pystray/_util/notify_dbus.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ffdf+8EbqFw3JnBQEVT5jJqKHCB9k4AJ42VFU5gvSDU=
+			</data>
+		</dict>
+		<key>Resources/pystray/_util/win32.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			SjwtDIEEBjLy+xd3ZEuoIU1Y7sGGE0OoziyiBTZtPf8=
+			</data>
+		</dict>
+		<key>Resources/pystray/_win32.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3kqWisHNUZKR/eWxNxZEao5b2IBatNnkKOouPWbzf7U=
+			</data>
+		</dict>
+		<key>Resources/pystray/_xorg.py</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			AdWh6ZqWEZhqqRrdXc5gowrd3QEhDXu9xHQXZKG3Tdo=
 			</data>
 		</dict>
 		<key>Resources/python3.14</key>
@@ -27662,181 +28119,6 @@
 			<key>hash2</key>
 			<data>
 			8VdP8xwPq1xzGyhK+i8alfkemaMmapOeqsuQvAWfQX0=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/INSTALLER</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			zuuue4knoyJ+UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/METADATA</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ZbWgjagfSRVRPnYJZf8Ut1GPZbe7Pv4NqzZLvMTUDLA=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/RECORD</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			I2xb4KVzjourikuC/TIAlWTsnK0cA8wISR0QgLSTf2A=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/REQUESTED</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/WHEEL</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/zCd3N1l69ArxyTb8rzEoP9TpbYXkqRFSNOD5OuxnTs=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/licenses/LICENSE</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			CeipvOyAZxBGUsFoaFqwkx54aPnIKEtm9a5u2uXxEws=
-			</data>
-		</dict>
-		<key>Resources/requests-2.32.5.dist-info/top_level.txt</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			fMSVmHfb5rbGOo6xv+O/tUX6j+WyixssE+SnwcDRxNQ=
-			</data>
-		</dict>
-		<key>Resources/requests/__init__.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			4xaAERmPDIBPsa2PsjpU9r06yooK+2mZKHTZAhWRWts=
-			</data>
-		</dict>
-		<key>Resources/requests/__version__.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QKDceK8K/ujqwDDc3oYrR0odOBYgKVOQQ5vFap/G/cg=
-			</data>
-		</dict>
-		<key>Resources/requests/_internal_utils.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			nMQymr4hs32TqVo5AbCrmcJEhvPUh7xXlluyqwslLiQ=
-			</data>
-		</dict>
-		<key>Resources/requests/adapters.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			8nX113gbb123aUtx2ETkAN/6IsYX+M2fRoLGluTEcRk=
-			</data>
-		</dict>
-		<key>Resources/requests/api.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/Zb9Oa7tzVIizTKwFrPjDEY9ejtm/OnSRERnADxGsQs=
-			</data>
-		</dict>
-		<key>Resources/requests/auth.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			kF75tqnLctZ9Mf/hm9TZIj4cQWnN5uxRz8oWsx5wmR0=
-			</data>
-		</dict>
-		<key>Resources/requests/certs.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Z9Sb410Anv6jUFTyss0jFFhU6xst8ctELqfy8Ev23gw=
-			</data>
-		</dict>
-		<key>Resources/requests/compat.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J7sIjR6XoDGp5JTVzOxkK5fSoUVUa/Pjc7iRZhAWGmI=
-			</data>
-		</dict>
-		<key>Resources/requests/cookies.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			bNi+iqEj4NPZ00+ob+rHvzkvObzN3lEpgw3g6paS3Xw=
-			</data>
-		</dict>
-		<key>Resources/requests/exceptions.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			jJPS1UWATs86ShVUaLorTiJb1SaGuoNEWgICJep+VkY=
-			</data>
-		</dict>
-		<key>Resources/requests/help.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			gPX5d/H7Xd88aDABejhqGgl9B1VFRTt5BmiYvL3PzIQ=
-			</data>
-		</dict>
-		<key>Resources/requests/hooks.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			CiuysiHA39V5UfcCBXFIx83IrDpuwfN9RcTUgv28ftQ=
-			</data>
-		</dict>
-		<key>Resources/requests/models.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MjZdZ4k7tnw+1nz5PKShjmPmqyk0L6DciwnFngb/Vk4=
-			</data>
-		</dict>
-		<key>Resources/requests/packages.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/g0gZ681UyAlKHRjH6kanbaoxx2eAb6qzcXiODyTIoc=
-			</data>
-		</dict>
-		<key>Resources/requests/sessions.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Cl1dpEnOfwrzzPbku+emepNeN4Rt/0/58Iy2x+JGTm8=
-			</data>
-		</dict>
-		<key>Resources/requests/status_codes.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			iJUAeA25baTdw+6PfD0eF4qhpINDJRJI+yaMqxs4LEI=
-			</data>
-		</dict>
-		<key>Resources/requests/structures.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+IbmhVz06S+5aPSZuUthZ6+6D9XOjRuTXHOabY041XM=
-			</data>
-		</dict>
-		<key>Resources/requests/utils.py</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			WqU86rZ3wvhC+tQjWcjtH/HEKZwWB3iWCZV6SW5DEdQ=
 			</data>
 		</dict>
 		<key>Resources/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/INSTALLER</key>

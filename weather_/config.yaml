@@ -1,4 +1,4 @@
-interval_minutes: 30
+interval_minutes: 1
 state_file: "alerts_state.json"
 
 cities:

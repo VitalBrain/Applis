@@ -3,17 +3,39 @@ import json
 import hashlib
 import subprocess
 import platform
-from pathlib import Path
-from datetime import datetime
 import requests
 import yaml
+import pystray
+import threading
+import sys
+from pathlib import Path
+from datetime import datetime
+from pystray import MenuItem as item
+from PIL import Image
 
 OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast"
 CONFIG_FILE = "config.yaml"
 
+_stop_event = threading.Event()
+
+
+def on_quit(icon, _item):
+    _stop_event.set()
+    icon.stop()
+    # Évite sys.exit(0) ici : sur macOS, ça peut être brutal.
+    # On laisse le process se terminer proprement.
+
+
+def resource_path(rel: str) -> str:
+    """
+    Permet de retrouver les fichiers packagés par PyInstaller (--add-data)
+    """
+    base = getattr(sys, "_MEIPASS", Path(__file__).parent)
+    return str(Path(base) / rel)
+
 
 def load_config():
-    with open(CONFIG_FILE, "r", encoding="utf-8") as f:
+    with open(resource_path(CONFIG_FILE), "r", encoding="utf-8") as f:
         return yaml.safe_load(f)
 
 
@@ -68,8 +90,6 @@ def format_alert(alert: dict) -> str:
     return "\n".join(lines)
 
 
-# -------- Notifications multiplateforme --------
-
 def notify_macos(title: str, message: str) -> bool:
     try:
         title = title.replace('"', '\\"')
@@ -82,7 +102,6 @@ def notify_macos(title: str, message: str) -> bool:
 
 
 def notify_windows(title: str, message: str) -> bool:
-    # Windows 10/11 : winotify
     try:
         from winotify import Notification, audio
         toast = Notification(app_id="WeatherAlerts", title=title, msg=message)
@@ -97,17 +116,14 @@ def notify(title: str, message: str) -> None:
     os_name = platform.system().lower()
 
     ok = False
-    if "darwin" in os_name:          # macOS
+    if "darwin" in os_name:
         ok = notify_macos(title, message)
-    elif "windows" in os_name:       # Windows
+    elif "windows" in os_name:
         ok = notify_windows(title, message)
 
     if not ok:
-        # fallback minimal
         print(f"\n[NOTIF] {title}\n{message}\n")
 
-
-# -------- Boucle principale --------
 
 def check_once(config: dict, state: dict, state_path: Path) -> None:
     ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -126,7 +142,6 @@ def check_once(config: dict, state: dict, state_path: Path) -> None:
 
         current_ids = [stable_alert_id(a) for a in alerts]
         known = set(state.get(name, []))
-
         new_alerts = [(aid, a) for a, aid in zip(alerts, current_ids) if aid not in known]
 
         if not alerts:
@@ -145,21 +160,41 @@ def check_once(config: dict, state: dict, state_path: Path) -> None:
     save_state(state_path, state)
 
 
-def main():
-    config = load_config()
-    interval_sec = int(config.get("interval_minutes", 30)) * 60
-    state_path = Path(config.get("state_file", "alerts_state.json"))
-
-    state = load_state(state_path)
-
+def monitor_worker():
     print("🌦 Monitoring alertes météo (Open-Meteo / MeteoAlarm)")
-    print(f"⏱ Intervalle: {interval_sec // 60} min")
-    print(f"💾 State: {state_path.resolve()}")
     print(f"🖥 OS: {platform.system()}")
 
-    while True:
-        check_once(config, state, state_path)
-        time.sleep(interval_sec)
+    while not _stop_event.is_set():
+        try:
+            config = load_config()
+            interval_sec = int(config.get("interval_minutes", 30)) * 60
+            state_path = Path(config.get("state_file", "alerts_state.json"))
+            state = load_state(state_path)
+
+            print(f"⏱ Intervalle: {interval_sec // 60} min")
+            print(f"💾 State: {state_path.resolve()}")
+            check_once(config, state, state_path)
+        except Exception as e:
+            print(f"❌ Erreur monitoring: {e}")
+
+        # Sleep "interruptible"
+        for _ in range(1, 60):
+            if _stop_event.is_set():
+                break
+            time.sleep(max(1, interval_sec // 60))  # simple (ou remplace par un vrai sleep interruptible)
+        # plus simple et correct :
+        # _stop_event.wait(interval_sec)
+
+
+def main():
+    # 1) Démarre le monitoring en arrière-plan
+    threading.Thread(target=monitor_worker, daemon=True).start()
+
+    # 2) Démarre le tray sur le thread principal (OBLIGATOIRE macOS)
+    image = Image.open(resource_path("icon.png"))
+    menu = (item("Quitter", on_quit),)
+    icon = pystray.Icon("weather_alert", image, "WeatherAlert", menu)
+    icon.run()
 
 
 if __name__ == "__main__":
