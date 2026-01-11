@@ -1,3 +1,14 @@
+# python -m PyInstaller \
+#   --windowed \
+#   --name "WeatherAlert" \
+#   --collect-all pystray \
+#   --collect-all Pillow \
+#   --collect-all pandas \
+#   --collect-all pyxlsb \
+#   --collect-all tkinterdnd2 \
+#   --add-data "icon.png:." \
+#   --add-data "config.yaml:." \
+#   weater_app.py
 import time
 import json
 import hashlib

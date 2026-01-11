@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9d7b8ef03aa6cac17ef954843c2c057f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+        <div style="
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            z-index: 9999;
+            background: white;
+            padding: 10px 12px;
+            border: 2px solid #444;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            font-size: 14px;
+            ">
+        <div style="font-weight: 700; margin-bottom: 8px;">Légende</div>
+
+        <div style="display:flex; align-items:center; gap:8px; margin:4px 0;">
+            <span style="width:12px; height:12px; background:#d9534f; display:inline-block; border-radius:50%;"></span>
+            <span>🔴 À contacter</span>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:8px; margin:4px 0;">
+            <span style="width:12px; height:12px; background:#f0ad4e; display:inline-block; border-radius:50%;"></span>
+            <span>🟧 Contacté (📞)</span>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:8px; margin:4px 0;">
+            <span style="width:12px; height:12px; background:#5cb85c; display:inline-block; border-radius:50%;"></span>
+            <span>🟩 Flyer distribué (📄)</span>
+        </div>
+
+        <div style="margin-top:8px; color:#666; font-size:12px;">
+            Utilise le menu en haut à droite pour filtrer.
+        </div>
+        </div>
+        
+    
+            <div class="folium-map" id="map_9d7b8ef03aa6cac17ef954843c2c057f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9d7b8ef03aa6cac17ef954843c2c057f = L.map(
+                "map_9d7b8ef03aa6cac17ef954843c2c057f",
+                {
+                    center: [48.858073666666655, 2.3439615],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_9d7b8ef03aa6cac17ef954843c2c057f);
+
+            
+
+        
+    
+            var tile_layer_a2423d57396b93bc924c0b518400a335 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a2423d57396b93bc924c0b518400a335.addTo(map_9d7b8ef03aa6cac17ef954843c2c057f);
+        
+    
+            var feature_group_ad46777cdfb0022c71ba394f3f94f219 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_a45a989d3a496b12a087e2d75a069c9c = L.marker(
+                [48.864221, 2.36579],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_afb0c746e9e23ede1dec890a9554c534 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f4b508826664d6c327da1ac2cc98aa1 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_30b512312a197eb8aa5319a50730ac1b = $(`<div id="html_30b512312a197eb8aa5319a50730ac1b" style="width: 100.0%; height: 100.0%;"><b>Bicycle Store Paris République</b><br>Independant<br>17 Bd du Temple, 75003 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_3f4b508826664d6c327da1ac2cc98aa1.setContent(html_30b512312a197eb8aa5319a50730ac1b);
+            
+        
+
+        marker_a45a989d3a496b12a087e2d75a069c9c.bindPopup(popup_3f4b508826664d6c327da1ac2cc98aa1)
+        ;
+
+        
+    
+    
+            marker_a45a989d3a496b12a087e2d75a069c9c.bindTooltip(
+                `<div>
+                     Bicycle Store Paris République
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a45a989d3a496b12a087e2d75a069c9c.setIcon(icon_afb0c746e9e23ede1dec890a9554c534);
+            
+    
+            var marker_43915aef75d7074e94a9762c8f30119b = L.marker(
+                [48.847798, 2.351162],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_ff8db809b13a271b1efae28004b353f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45eb77ed409fe05ea1b26b2432a35ac6 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_7e3aa8d219ce3cc7e72424fba818c79f = $(`<div id="html_7e3aa8d219ce3cc7e72424fba818c79f" style="width: 100.0%; height: 100.0%;"><b>Holland Bikes Paris 5</b><br>Independant<br>17 Rue des Écoles, 75005 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_45eb77ed409fe05ea1b26b2432a35ac6.setContent(html_7e3aa8d219ce3cc7e72424fba818c79f);
+            
+        
+
+        marker_43915aef75d7074e94a9762c8f30119b.bindPopup(popup_45eb77ed409fe05ea1b26b2432a35ac6)
+        ;
+
+        
+    
+    
+            marker_43915aef75d7074e94a9762c8f30119b.bindTooltip(
+                `<div>
+                     Holland Bikes Paris 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_43915aef75d7074e94a9762c8f30119b.setIcon(icon_ff8db809b13a271b1efae28004b353f3);
+            
+    
+            var marker_9ad41cb1262338a203d7b29ddd02ed05 = L.marker(
+                [48.886655, 2.304659],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_22e3444b8e5dd4757c9948d94f571ada = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85045eaae2ccb425023584d63d39280b = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_210262a68cee93ae81a7f3d63ffd0da7 = $(`<div id="html_210262a68cee93ae81a7f3d63ffd0da7" style="width: 100.0%; height: 100.0%;"><b>Holland Bikes Paris 17</b><br>Independant<br>154 Av. de Wagram, 75017 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_85045eaae2ccb425023584d63d39280b.setContent(html_210262a68cee93ae81a7f3d63ffd0da7);
+            
+        
+
+        marker_9ad41cb1262338a203d7b29ddd02ed05.bindPopup(popup_85045eaae2ccb425023584d63d39280b)
+        ;
+
+        
+    
+    
+            marker_9ad41cb1262338a203d7b29ddd02ed05.bindTooltip(
+                `<div>
+                     Holland Bikes Paris 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ad41cb1262338a203d7b29ddd02ed05.setIcon(icon_22e3444b8e5dd4757c9948d94f571ada);
+            
+    
+            var marker_80cfc09bb7567125a3240071bde616cd = L.marker(
+                [48.87208, 2.326576],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_2863ffe1d0b33a0af0943035f6093cad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b363c439c1d5145445ebf3b8e5ec6212 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_7cade20f6df7819870d566a2e232cbaf = $(`<div id="html_7cade20f6df7819870d566a2e232cbaf" style="width: 100.0%; height: 100.0%;"><b>La Roue Liber</b><br>Independant<br>32 Rue Vignon, 75009 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_b363c439c1d5145445ebf3b8e5ec6212.setContent(html_7cade20f6df7819870d566a2e232cbaf);
+            
+        
+
+        marker_80cfc09bb7567125a3240071bde616cd.bindPopup(popup_b363c439c1d5145445ebf3b8e5ec6212)
+        ;
+
+        
+    
+    
+            marker_80cfc09bb7567125a3240071bde616cd.bindTooltip(
+                `<div>
+                     La Roue Liber
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_80cfc09bb7567125a3240071bde616cd.setIcon(icon_2863ffe1d0b33a0af0943035f6093cad);
+            
+    
+            var marker_bc60a1deb25d2abcdf1051dc9d601b09 = L.marker(
+                [48.871817, 2.361619],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_519cf27c2d85e84fc6c9ad41212e14b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d96eec5aed1aabf47e8d4bad1f30356 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_3abf390d01a6f8db53d561d9324c326a = $(`<div id="html_3abf390d01a6f8db53d561d9324c326a" style="width: 100.0%; height: 100.0%;"><b>Chouette Vélo de Ville</b><br>Independant<br>4 Pass. des Marais, 75010 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_1d96eec5aed1aabf47e8d4bad1f30356.setContent(html_3abf390d01a6f8db53d561d9324c326a);
+            
+        
+
+        marker_bc60a1deb25d2abcdf1051dc9d601b09.bindPopup(popup_1d96eec5aed1aabf47e8d4bad1f30356)
+        ;
+
+        
+    
+    
+            marker_bc60a1deb25d2abcdf1051dc9d601b09.bindTooltip(
+                `<div>
+                     Chouette Vélo de Ville
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bc60a1deb25d2abcdf1051dc9d601b09.setIcon(icon_519cf27c2d85e84fc6c9ad41212e14b0);
+            
+    
+            var marker_7bc34b6d9cc36b7d38ea91f3f8051054 = L.marker(
+                [48.883635, 2.34254],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_6d407803418ebbea22b0eaf012a84828 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7ebf20e2e6b9c86817f01c6d26934f3 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_66eed4d98c68d4bcc969a1105fed87f2 = $(`<div id="html_66eed4d98c68d4bcc969a1105fed87f2" style="width: 100.0%; height: 100.0%;"><b>Veloparis</b><br>Independant<br>44 Rue d'Orsel, 75018 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_c7ebf20e2e6b9c86817f01c6d26934f3.setContent(html_66eed4d98c68d4bcc969a1105fed87f2);
+            
+        
+
+        marker_7bc34b6d9cc36b7d38ea91f3f8051054.bindPopup(popup_c7ebf20e2e6b9c86817f01c6d26934f3)
+        ;
+
+        
+    
+    
+            marker_7bc34b6d9cc36b7d38ea91f3f8051054.bindTooltip(
+                `<div>
+                     Veloparis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7bc34b6d9cc36b7d38ea91f3f8051054.setIcon(icon_6d407803418ebbea22b0eaf012a84828);
+            
+    
+            var marker_ca594d90edaece45172f7342138463be = L.marker(
+                [48.849324, 2.353723],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_6577c66f14ba38e44bef2b2dea1a5903 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b0678757d2b6028b5a704aae05f09da4 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_c64ea9ae63cd59924eb8368f794dd24e = $(`<div id="html_c64ea9ae63cd59924eb8368f794dd24e" style="width: 100.0%; height: 100.0%;"><b>À Vos Vélos Magasin de Vélos Paris 5</b><br>Independant<br>15 Bd Saint-Germain, 75005 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_b0678757d2b6028b5a704aae05f09da4.setContent(html_c64ea9ae63cd59924eb8368f794dd24e);
+            
+        
+
+        marker_ca594d90edaece45172f7342138463be.bindPopup(popup_b0678757d2b6028b5a704aae05f09da4)
+        ;
+
+        
+    
+    
+            marker_ca594d90edaece45172f7342138463be.bindTooltip(
+                `<div>
+                     À Vos Vélos Magasin de Vélos Paris 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ca594d90edaece45172f7342138463be.setIcon(icon_6577c66f14ba38e44bef2b2dea1a5903);
+            
+    
+            var marker_bd03d9a90c013a94f4951b63fa35d5b1 = L.marker(
+                [48.849628, 2.323563],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_d46d7ef57138fd6394de81f2e6bcd01a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0294af4c6178fafa78db89a042c0bbf7 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_a947f4d348b80a5dd67c2aff89217c8e = $(`<div id="html_a947f4d348b80a5dd67c2aff89217c8e" style="width: 100.0%; height: 100.0%;"><b>Les Vélos Parisiens</b><br>Independant<br>3 Rue de l'Abbé Grégoire, 75006 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_0294af4c6178fafa78db89a042c0bbf7.setContent(html_a947f4d348b80a5dd67c2aff89217c8e);
+            
+        
+
+        marker_bd03d9a90c013a94f4951b63fa35d5b1.bindPopup(popup_0294af4c6178fafa78db89a042c0bbf7)
+        ;
+
+        
+    
+    
+            marker_bd03d9a90c013a94f4951b63fa35d5b1.bindTooltip(
+                `<div>
+                     Les Vélos Parisiens
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bd03d9a90c013a94f4951b63fa35d5b1.setIcon(icon_d46d7ef57138fd6394de81f2e6bcd01a);
+            
+    
+            var marker_41910140886642aca1fdd33d3cc2fa18 = L.marker(
+                [48.870149, 2.360351],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_a85a18b76b970dbe199a917732cd1acb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_549a0fe681b7de4ed5c29730c8ff2430 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_e4d73aef42e0b1a564dd44c85e46bb25 = $(`<div id="html_e4d73aef42e0b1a564dd44c85e46bb25" style="width: 100.0%; height: 100.0%;"><b>La Chouette</b><br>Independant<br>20 Rue du Château d'Eau, 75010 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_549a0fe681b7de4ed5c29730c8ff2430.setContent(html_e4d73aef42e0b1a564dd44c85e46bb25);
+            
+        
+
+        marker_41910140886642aca1fdd33d3cc2fa18.bindPopup(popup_549a0fe681b7de4ed5c29730c8ff2430)
+        ;
+
+        
+    
+    
+            marker_41910140886642aca1fdd33d3cc2fa18.bindTooltip(
+                `<div>
+                     La Chouette
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41910140886642aca1fdd33d3cc2fa18.setIcon(icon_a85a18b76b970dbe199a917732cd1acb);
+            
+    
+            var marker_ceacbc6ff987349bd57d730135597730 = L.marker(
+                [48.859143, 2.382776],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_5b33b00a1b84f23b91fb97af0921be31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4991b74574a75f96c210c00c051409f = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_43e29b62334991d231df8a208effd147 = $(`<div id="html_43e29b62334991d231df8a208effd147" style="width: 100.0%; height: 100.0%;"><b>Vélo Vintage Paris</b><br>Independant<br>18 Rue Pache, 75011 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_c4991b74574a75f96c210c00c051409f.setContent(html_43e29b62334991d231df8a208effd147);
+            
+        
+
+        marker_ceacbc6ff987349bd57d730135597730.bindPopup(popup_c4991b74574a75f96c210c00c051409f)
+        ;
+
+        
+    
+    
+            marker_ceacbc6ff987349bd57d730135597730.bindTooltip(
+                `<div>
+                     Vélo Vintage Paris
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ceacbc6ff987349bd57d730135597730.setIcon(icon_5b33b00a1b84f23b91fb97af0921be31);
+            
+    
+            var marker_ca3dc66f9d2b437a4d075a7861e6f97f = L.marker(
+                [48.849729, 2.381076],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_03622d5d4f18379989677687853cab40 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9fb93063161993632b6c5b7452b00035 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_8ed0d209591c478ece20510aeaf21067 = $(`<div id="html_8ed0d209591c478ece20510aeaf21067" style="width: 100.0%; height: 100.0%;"><b>Jour de Vélo Bastille</b><br>Independant<br>41 Rue de Cîteaux, 75012 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_9fb93063161993632b6c5b7452b00035.setContent(html_8ed0d209591c478ece20510aeaf21067);
+            
+        
+
+        marker_ca3dc66f9d2b437a4d075a7861e6f97f.bindPopup(popup_9fb93063161993632b6c5b7452b00035)
+        ;
+
+        
+    
+    
+            marker_ca3dc66f9d2b437a4d075a7861e6f97f.bindTooltip(
+                `<div>
+                     Jour de Vélo Bastille
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ca3dc66f9d2b437a4d075a7861e6f97f.setIcon(icon_03622d5d4f18379989677687853cab40);
+            
+    
+            var marker_8e5703bdf8cf9344156c0bf687514323 = L.marker(
+                [48.850253, 2.359013],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_ec6d3348ba9f20fa21aad9fa1adddd57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_49060d033c5a54f2fccaacd016295610 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_1d32087447f55cb386f00145cf572ac2 = $(`<div id="html_1d32087447f55cb386f00145cf572ac2" style="width: 100.0%; height: 100.0%;"><b>Giant</b><br>Franchise/Marque<br>1 Bd Henri IV, 75004 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_49060d033c5a54f2fccaacd016295610.setContent(html_1d32087447f55cb386f00145cf572ac2);
+            
+        
+
+        marker_8e5703bdf8cf9344156c0bf687514323.bindPopup(popup_49060d033c5a54f2fccaacd016295610)
+        ;
+
+        
+    
+    
+            marker_8e5703bdf8cf9344156c0bf687514323.bindTooltip(
+                `<div>
+                     Giant
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8e5703bdf8cf9344156c0bf687514323.setIcon(icon_ec6d3348ba9f20fa21aad9fa1adddd57);
+            
+    
+            var marker_3d79eb9c9db16398a610693f09f7f942 = L.marker(
+                [48.86948, 2.362409],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_debe7e1dc9174274de9a9505519202c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b2b5b6a2e4a7c9de6fe28ef5cc853045 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_65ab5cb08386b89ed33f4607c9a80724 = $(`<div id="html_65ab5cb08386b89ed33f4607c9a80724" style="width: 100.0%; height: 100.0%;"><b>Paris vélo</b><br>Independant<br>10 Bd de Magenta, 75010 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_b2b5b6a2e4a7c9de6fe28ef5cc853045.setContent(html_65ab5cb08386b89ed33f4607c9a80724);
+            
+        
+
+        marker_3d79eb9c9db16398a610693f09f7f942.bindPopup(popup_b2b5b6a2e4a7c9de6fe28ef5cc853045)
+        ;
+
+        
+    
+    
+            marker_3d79eb9c9db16398a610693f09f7f942.bindTooltip(
+                `<div>
+                     Paris vélo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d79eb9c9db16398a610693f09f7f942.setIcon(icon_debe7e1dc9174274de9a9505519202c4);
+            
+    
+            var marker_767c11772c79c5c8f9eb734b7ce6e5e4 = L.marker(
+                [48.848464, 2.275045],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_95d759d66d354f2bf9569de5741e28bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d6f87f00b63cd403e69e279b0ed1518 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_9b61b5f06fa4dac6e26d8b2bcf95cde8 = $(`<div id="html_9b61b5f06fa4dac6e26d8b2bcf95cde8" style="width: 100.0%; height: 100.0%;"><b>Les Cyclistes Branchés</b><br>Independant<br>47 Av. de Versailles, 75016 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_1d6f87f00b63cd403e69e279b0ed1518.setContent(html_9b61b5f06fa4dac6e26d8b2bcf95cde8);
+            
+        
+
+        marker_767c11772c79c5c8f9eb734b7ce6e5e4.bindPopup(popup_1d6f87f00b63cd403e69e279b0ed1518)
+        ;
+
+        
+    
+    
+            marker_767c11772c79c5c8f9eb734b7ce6e5e4.bindTooltip(
+                `<div>
+                     Les Cyclistes Branchés
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_767c11772c79c5c8f9eb734b7ce6e5e4.setIcon(icon_95d759d66d354f2bf9569de5741e28bb);
+            
+    
+            var marker_e3f2c2021652e9c9043f15e821d24ed2 = L.marker(
+                [48.862052, 2.339989],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_d3c91c85a073d30119463464874aa85f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78e8d58aff5dbf312a7e59ab3f0737b5 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_eb849c919cc75d59e9f1b667eb5d9edb = $(`<div id="html_eb849c919cc75d59e9f1b667eb5d9edb" style="width: 100.0%; height: 100.0%;"><b>Cycles Saint-Honoré</b><br>Independant<br>156 Rue Saint-Honoré, 75001 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_78e8d58aff5dbf312a7e59ab3f0737b5.setContent(html_eb849c919cc75d59e9f1b667eb5d9edb);
+            
+        
+
+        marker_e3f2c2021652e9c9043f15e821d24ed2.bindPopup(popup_78e8d58aff5dbf312a7e59ab3f0737b5)
+        ;
+
+        
+    
+    
+            marker_e3f2c2021652e9c9043f15e821d24ed2.bindTooltip(
+                `<div>
+                     Cycles Saint-Honoré
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3f2c2021652e9c9043f15e821d24ed2.setIcon(icon_d3c91c85a073d30119463464874aa85f);
+            
+    
+            var marker_32ca4bc8e8a770d15f7ffb21922e3214 = L.marker(
+                [48.822194, 2.305848],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_f9597ddc6afae847ef0b47bcf5621e19 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1726ca8fcc6717657fd7daf17f4f5ce7 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_5b4722e1c9135a87aad3ceb82d82bb1f = $(`<div id="html_5b4722e1c9135a87aad3ceb82d82bb1f" style="width: 100.0%; height: 100.0%;"><b>Paris Bike Company</b><br>Independant<br>29 Rue Victor Hugo, 92240 Malakoff, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_1726ca8fcc6717657fd7daf17f4f5ce7.setContent(html_5b4722e1c9135a87aad3ceb82d82bb1f);
+            
+        
+
+        marker_32ca4bc8e8a770d15f7ffb21922e3214.bindPopup(popup_1726ca8fcc6717657fd7daf17f4f5ce7)
+        ;
+
+        
+    
+    
+            marker_32ca4bc8e8a770d15f7ffb21922e3214.bindTooltip(
+                `<div>
+                     Paris Bike Company
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_32ca4bc8e8a770d15f7ffb21922e3214.setIcon(icon_f9597ddc6afae847ef0b47bcf5621e19);
+            
+    
+            var marker_136ff6815c5d4b138fa393a012e3dae1 = L.marker(
+                [48.845251, 2.312233],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_3558ad91c222e0c11ed20c981684eb4c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f90e60d6c5d388f8dadb2676019a80a7 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_264f13542f0dc5950ed3e3aa014dfd72 = $(`<div id="html_264f13542f0dc5950ed3e3aa014dfd72" style="width: 100.0%; height: 100.0%;"><b>CYCLOBIKE-SUPER73 Paris</b><br>Independant<br>163 Rue de Sèvres, 75015 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_f90e60d6c5d388f8dadb2676019a80a7.setContent(html_264f13542f0dc5950ed3e3aa014dfd72);
+            
+        
+
+        marker_136ff6815c5d4b138fa393a012e3dae1.bindPopup(popup_f90e60d6c5d388f8dadb2676019a80a7)
+        ;
+
+        
+    
+    
+            marker_136ff6815c5d4b138fa393a012e3dae1.bindTooltip(
+                `<div>
+                     CYCLOBIKE-SUPER73 Paris
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_136ff6815c5d4b138fa393a012e3dae1.setIcon(icon_3558ad91c222e0c11ed20c981684eb4c);
+            
+    
+            var marker_786bfc58e49a361cb1bcd174e398e6ba = L.marker(
+                [48.843453, 2.382935],
+                {
+}
+            ).addTo(feature_group_ad46777cdfb0022c71ba394f3f94f219);
+        
+    
+            var icon_02b8fde85651c5efddc2abdd7eb3fed9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f426134a155587e09c1acec3ffb7aa4e = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_7dbe1c983388a39fde08f104cf8e995c = $(`<div id="html_7dbe1c983388a39fde08f104cf8e995c" style="width: 100.0%; height: 100.0%;"><b>Culture Vélo Paris 12ème</b><br>Franchise/Réseau<br>90 Av. Daumesnil, 75012 Paris, France<br><br><b>Statut:</b> 🔴 À contacter<br>📞 Contacté : Non<br>📄 Flyer distribué : Non</div>`)[0];
+                popup_f426134a155587e09c1acec3ffb7aa4e.setContent(html_7dbe1c983388a39fde08f104cf8e995c);
+            
+        
+
+        marker_786bfc58e49a361cb1bcd174e398e6ba.bindPopup(popup_f426134a155587e09c1acec3ffb7aa4e)
+        ;
+
+        
+    
+    
+            marker_786bfc58e49a361cb1bcd174e398e6ba.bindTooltip(
+                `<div>
+                     Culture Vélo Paris 12ème
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_786bfc58e49a361cb1bcd174e398e6ba.setIcon(icon_02b8fde85651c5efddc2abdd7eb3fed9);
+            
+    
+            feature_group_ad46777cdfb0022c71ba394f3f94f219.addTo(map_9d7b8ef03aa6cac17ef954843c2c057f);
+        
+    
+            var feature_group_a00c2e17af1351b17e43bd288e0db444 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_a00c2e17af1351b17e43bd288e0db444.addTo(map_9d7b8ef03aa6cac17ef954843c2c057f);
+        
+    
+            var feature_group_b925a7fee3f5421376b54030bf53272c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_b925a7fee3f5421376b54030bf53272c.addTo(map_9d7b8ef03aa6cac17ef954843c2c057f);
+        
+    
+            var layer_control_74c464378683ee85d4af6e59d40c12e1_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_a2423d57396b93bc924c0b518400a335,
+                },
+                overlays :  {
+                    "\ud83d\udd34 \u00c0 contacter" : feature_group_ad46777cdfb0022c71ba394f3f94f219,
+                    "\ud83d\udfe7 Contact\u00e9" : feature_group_a00c2e17af1351b17e43bd288e0db444,
+                    "\ud83d\udfe9 Flyer distribu\u00e9" : feature_group_b925a7fee3f5421376b54030bf53272c,
+                },
+            };
+            let layer_control_74c464378683ee85d4af6e59d40c12e1 = L.control.layers(
+                layer_control_74c464378683ee85d4af6e59d40c12e1_layers.base_layers,
+                layer_control_74c464378683ee85d4af6e59d40c12e1_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_9d7b8ef03aa6cac17ef954843c2c057f);
+
+        
+</script>
+</html>
